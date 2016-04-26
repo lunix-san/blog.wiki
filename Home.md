@@ -1,4 +1,4 @@
-# Bienvenidos al wiki del proyecto final de la materia de Utilerías y herrameintas de software libre.
+# Bienvenidos al wiki del proyecto final de la materia de Utilerías y herramientas de software libre.
 
 ## Los detalles del proyecto son: <br />
 
